@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS TEXT</title>
+<style>
+#head1{
+color:pink;
+
+
+}
+</style>
+</head>
+<body>
+<h1 id="head1">CASCADING STYLE SHEET</h1>
+<p>
+I am  Pavithra. I am from MGIT.
+</p>
+
+
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS_Table</title>
+<style>
+table, th, td{
+border:solid 5px orange;
+border-collapse:collapse;
+}
+table{
+width:100%;
+height:500px;
+}
+td{
+text-align:center;
+vertical-align:top;
+}
+th{
+color: blue;
+}
+/*tr:hover{
+background-color:lightgreen;
+}*/
+tr:nth-child(even)
+{
+background-color:lightpink;
+}
+tr:nth-child(odd)
+{
+background-color:lightblue;
+}
+
+
+</style>
+</head>
+<body>
+<h1>JAVASCRIPT</h1><table >
+<caption><h3>MGIT STUDENT DETAILS</h3></caption>
+<tr>
+<th>Roll No.</th>
+<th>College Name</th>
+<th>Name</th>
+<th>Branch</th>
+<th colspan="2">Mobile No.</th>
+</tr>
+<tr>
+<td>01</td>
+<td rowspan="3">MGIT</td>
+<td>Pavithra</td>
+<td>IT</td>
+<td>1236547890</td>
+<td>5869321478</td>
+</tr>
+<tr>
+<td>02</td>
+<td>Sweccha</td>
+<td rowspan="2">CSE</td>
+<td>7852146390</td>
+<td>5869321478</td>
+</tr>
+<tr>
+<td>03</td>
+<td>Saloni</td>
+<td>8523697451</td>
+<td>5869321478</td>
+</tr>
+</table>
+</body>
+</html>

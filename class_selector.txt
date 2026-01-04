@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CLASS_SELECTOR</title>
+<style>
+#id1{
+background-color:pink;
+text-align:center;
+}
+#id2{
+color:orange;
+text-align:center;
+}
+#id3{
+text-align:center;
+}
+
+</style>
+</head>
+<body>
+<h2 id="id2">HTML</h2>
+<h2 id="id1">CSS</h2>
+<h2 id="id3">JAVASCRIPT</h2>
+
+
+</body>
+</html>

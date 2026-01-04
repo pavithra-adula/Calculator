@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>INTERNAL CSS3</title>
+</head>
+<body>
+<h1>Headings</h1>
+<h2>Paragraph</h2>
+<h3>List</h3>
+<h3>Tables</h3>
+<h4>Forms</h4>
+<h4>Anchor Tag</h4>
+
+</body>
+</html>

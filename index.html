@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>calculator</title>
+<style>
+.maindiv{
+background-color:green;
+border:solid 4px red;
+display:grid;
+grid-template-columns:auto auto auto ;
+justify-content:center;
+
+}
+.maindiv2{
+display:flex;
+align-items:center;
+flex-direction:column;
+
+}
+.child{
+background-color:yellow;
+color:blue;
+border:solid 4px black;
+height:50px;
+width:50px;
+font-size:30px;
+margin:20px;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:50%;
+}
+
+input[type=text]{
+height:50px;
+width:300px;
+
+}
+
+</style>
+</head>
+<body>
+<div class="maindiv2">
+<input   border:solid 4px red; placeholder="enter the value" type="text" id="input"  readonly ></input>
+
+<br><br>
+<div class="maindiv">
+<div class="child" onclick="appendValue('1')">1</div>
+<div class="child" onclick="appendValue('2')">2</div>
+<div class="child" onclick="appendValue('3')">3</div>
+<div class="child" onclick="appendValue('4')">4</div>
+<div class="child" onclick="appendValue('5')">5</div>
+<div class="child" onclick="appendValue('6')">6</div>
+<div class="child" onclick="appendValue('7')">7</div>
+<div class="child" onclick="appendValue('8')">8</div>
+<div class="child" onclick="appendValue('9')">9</div>
+<div class="child" onclick="appendValue('0')">0</div>
+<div class="child" onclick="appendValue('+')">+</div>
+<div class="child" onclick="appendValue('-')">-</div>
+<div class="child" onclick="appendValue('*')">*</div>
+<div class="child" onclick="appendValue('/')">/</div>
+<div class="child" onclick="appendValue('%')">%</div>
+<div class="child" onclick="clearInput()">AC</div>
+<div class="child" onclick="appendValue('.')">.</div>
+<div class="child" onclick="calculate()">=</div>
+
+
+</div>
+</div>
+
+
+
+
+
+<script>
+
+let inputBox=document.getElementById("input");
+
+function appendValue(val){
+inputBox.value=inputBox.value+val;
+}
+
+function calculate(){
+try{
+inputBox.value=eval(inputBox.value);
+}
+catch{
+inputBox.value='Error'; //gets value from input box i.e id.
+}
+}
+
+function clearInput(){
+inputBox.value="";
+}
+
+
+
+
+</script>
+</body>
+</html>
